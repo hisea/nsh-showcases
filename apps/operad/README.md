@@ -24,8 +24,6 @@ A bot is a chat with an agent that keeps its memory. Ask it where a release stan
 
 ## A wiki you share
 
-![A note in the wiki, with the notes that link to it](preview3.png)
-
 Notes are plain Markdown files with links between them. You and your bots read and write the same pages, so what one bot learned is there for the next.
 
 ## On your own computer
